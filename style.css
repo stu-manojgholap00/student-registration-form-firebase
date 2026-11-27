@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    padding: 25px 15px;
+    color: #222;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.header {
+    background: #2563eb;
+    color: white;
+    padding: 30px 25px;
+    border-top: 7px solid #1746b0;
+}
+
+.header h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+section {
+    padding: 25px;
+}
+
+h2 {
+    font-size: 21px;
+    margin-bottom: 22px;
+    color: #2563eb;
+}
+
+label {
+    display: block;
+    margin: 17px 0 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4dbe6;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2563eb;
+}
+
+.phone-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #d4dbe6;
+    border-radius: 7px;
+    padding-left: 12px;
+}
+
+.phone-input span {
+    font-weight: bold;
+}
+
+.phone-input input {
+    border: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1746b0;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.message {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+@media(max-width: 480px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+}
